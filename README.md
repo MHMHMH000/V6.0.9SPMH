@@ -14,9 +14,6 @@ MH811c90b-
 MH4fa72ca9-
 MH89dfc802-
 MH83bdc81e-
-#KAZ
-MH9a5ad7e-
-MHc424ca79-
 #TIDE
 MHcf286a9a-
 #JIT
